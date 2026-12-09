@@ -18,21 +18,35 @@
     "href": "index.html#連絡先アクセス",
     "title": "Fujikawa Lab",
     "section": "連絡先・アクセス",
-    "text": "連絡先・アクセス\n\n所属: 沼津工業高等専門学校"
+    "text": "連絡先・アクセス\n\n所属: 沼津工業高等専門学校 (National Institute of Technology, Numazu College)\nお問い合わせ（Googleフォーム）"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "最新の業績一覧は researchmap もあわせてご覧ください。"
+  },
+  {
+    "objectID": "publications.html#論文-journal-papers",
+    "href": "publications.html#論文-journal-papers",
+    "title": "Publications",
+    "section": "論文 (Journal Papers)",
+    "text": "論文 (Journal Papers)\n\n準備中"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "脳波（EEG）などの生体信号解析および計測システムの構築に関する研究を行っています。"
+    "text": "脳波などの生体信号解析に関する研究を行っています。\n\n\n\nMRIやCTなどの医用画像データを用いた定量的画像解析や病態評価に関する臨床研究に取り組んでいます。"
   },
   {
     "objectID": "research.html#研究テーマ",
     "href": "research.html#研究テーマ",
     "title": "Research",
     "section": "",
-    "text": "脳波（EEG）などの生体信号解析および計測システムの構築に関する研究を行っています。"
+    "text": "脳波などの生体信号解析に関する研究を行っています。\n\n\n\nMRIやCTなどの医用画像データを用いた定量的画像解析や病態評価に関する臨床研究に取り組んでいます。"
   },
   {
     "objectID": "members.html",
@@ -54,19 +68,5 @@
     "title": "Members",
     "section": "学生 (Students)",
     "text": "学生 (Students)\n\n準備中"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "最新の業績一覧は researchmap もあわせてご覧ください。"
-  },
-  {
-    "objectID": "publications.html#論文-journal-papers",
-    "href": "publications.html#論文-journal-papers",
-    "title": "Publications",
-    "section": "論文 (Journal Papers)",
-    "text": "論文 (Journal Papers)\n\n準備中"
   }
 ]
