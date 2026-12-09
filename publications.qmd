@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-最新の業績一覧は [researchmap](https://researchmap.jp/) もあわせてご覧ください。
+最新の業績一覧は [researchmap](https://researchmap.jp/joj) もあわせてご覧ください。
 
 ## 論文 (Journal Papers)
 - 準備中
