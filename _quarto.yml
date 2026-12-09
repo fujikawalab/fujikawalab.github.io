@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Fujikawa Lab"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: members.qmd
+        text: Members
+      - href: publications.qmd
+        text: Publications
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
