@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "脳波（EEG）などの生体信号解析および計測システムの構築に関する研究を行っています。\n\n\n\nセンサ技術やエッジコンピューティングを活用した生体・生活支援システムの開発に取り組んでいます。"
-  },
-  {
-    "objectID": "research.html#研究テーマ",
-    "href": "research.html#研究テーマ",
-    "title": "Research",
-    "section": "",
-    "text": "脳波（EEG）などの生体信号解析および計測システムの構築に関する研究を行っています。\n\n\n\nセンサ技術やエッジコンピューティングを活用した生体・生活支援システムの開発に取り組んでいます。"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Fujikawa Lab",
@@ -35,18 +21,18 @@
     "text": "連絡先・アクセス\n\n所属: 沼津工業高等専門学校"
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "最新の業績一覧は researchmap もあわせてご覧ください。"
+    "text": "脳波（EEG）などの生体信号解析および計測システムの構築に関する研究を行っています。\n\n\n\nセンサ技術やエッジコンピューティングを活用した生体・生活支援システムの開発に取り組んでいます。"
   },
   {
-    "objectID": "publications.html#論文-journal-papers",
-    "href": "publications.html#論文-journal-papers",
-    "title": "Publications",
-    "section": "論文 (Journal Papers)",
-    "text": "論文 (Journal Papers)\n\n準備中"
+    "objectID": "research.html#研究テーマ",
+    "href": "research.html#研究テーマ",
+    "title": "Research",
+    "section": "",
+    "text": "脳波（EEG）などの生体信号解析および計測システムの構築に関する研究を行っています。\n\n\n\nセンサ技術やエッジコンピューティングを活用した生体・生活支援システムの開発に取り組んでいます。"
   },
   {
     "objectID": "members.html",
@@ -68,5 +54,19 @@
     "title": "Members",
     "section": "学生 (Students)",
     "text": "学生 (Students)\n\n準備中"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "最新の業績一覧は researchmap もあわせてご覧ください。"
+  },
+  {
+    "objectID": "publications.html#論文-journal-papers",
+    "href": "publications.html#論文-journal-papers",
+    "title": "Publications",
+    "section": "論文 (Journal Papers)",
+    "text": "論文 (Journal Papers)\n\n準備中"
   }
 ]
