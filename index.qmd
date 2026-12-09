@@ -8,4 +8,5 @@ title: "Fujikawa Lab"
 - **2026-12**: 研究室ホームページを開設しました。
 
 ## 連絡先・アクセス
-- 所属: 沼津工業高等専門学校
+- 所属: 沼津工業高等専門学校 (National Institute of Technology, Numazu College)
+- [お問い合わせ（Googleフォーム）](https://forms.gle/hqR56DRB6KbiHttz5){target="_blank"}
